@@ -9,7 +9,7 @@ Author: Akmeiir Amirseit, SDU (course SDS 307 Modern Regression Analysis, Homewo
 |---|---|
 | [`company_revenue_eda.ipynb`](company_revenue_eda.ipynb) | The full analysis, runs from top to bottom |
 | `companies_clean.csv` | The data (one company in one fiscal year per row) |
-| [`key_chart.png`](key_chart.png) | The key chart shown below |
+| [`key_chart.svg`](key_chart.svg) | The key chart shown below |
 
 ## 1. Question
 
