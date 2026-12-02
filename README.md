@@ -3,6 +3,8 @@
 Exploratory data analysis of US public companies, done before building a regression model.
 Author: Akmeiir Amirseit, SDU (course SDS 307 Modern Regression Analysis, Homework 1).
 
+**Repository:** [github.com/akmeir07/company-revenue-eda](https://github.com/akmeir07/company-revenue-eda) · **Portfolio:** [akmeir07.github.io](https://akmeir07.github.io) · **All my projects:** [github.com/akmeir07](https://github.com/akmeir07)
+
 | File | What it is |
 |---|---|
 | [`company_revenue_eda.ipynb`](company_revenue_eda.ipynb) | The full analysis, runs from top to bottom |
