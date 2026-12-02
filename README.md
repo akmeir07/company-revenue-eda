@@ -34,7 +34,7 @@ Which numbers in a company's financial statements move together with its yearly 
 
 Revenue is very skewed (skewness 13.4), but after a log transform it is almost symmetric (skewness −0.68), so a model should predict log revenue. Company-size numbers move most closely with revenue: total assets and current liabilities both have a correlation of 0.91 on the log scale, while profit numbers are much weaker (net income 0.48). Several size numbers repeat the same information (variance inflation factor above 10), so the regression should use a reduced set of features.
 
-![Company size, not profit, moves with revenue](key_chart.png)
+![Company size, not profit, moves with revenue](key_chart.svg)
 
 ## 5. What I learned
 
